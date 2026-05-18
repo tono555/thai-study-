@@ -181,7 +181,7 @@ export default function QuizPage() {
             ))}
           </div>
           <button
-            onClick={() => startQuiz(wrong, true)}
+            onClick={() => startQuiz(wrong.map((q) => q.phrase), true)}
             className="w-full py-3 bg-red-500 text-white font-bold rounded-2xl hover:bg-red-600 transition mb-3"
           >
             もう一度！
